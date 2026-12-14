@@ -1,0 +1,9 @@
+Coloque aqui as 3 fotos do topo do site, com exatamente estes nomes:
+
+  temporada.jpg  (anfitrião ou faxineira com o celular)
+  eventos.jpg    (responsável num salão de eventos)
+  vistoria.jpg   (vistoria de imóvel com o celular)
+
+Formato deitado (4:3), de preferência com 1200 x 900 pixels ou parecido.
+Enquanto a foto não existir, o site mostra o quadro colorido com a legenda.
+Use fotos suas ou de banco de imagens com licença. Não use fotos tiradas de outros sites.
